@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/firsteditText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="143dp"
+        android:ems="10"
+        android:hint="Number1"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/SecondeditText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/SecondeditText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="77dp"
+        android:ems="10"
+        android:hint="Number2"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/textview"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/firsteditText" />
+
+    <TextView
+        android:id="@+id/textview"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:layout_marginBottom="91dp"
+        android:text="Result "
+        android:textSize="34sp"
+        app:layout_constraintBottom_toTopOf="@+id/linearLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/SecondeditText" />
+
+    <LinearLayout
+        android:layout_width="382dp"
+        android:layout_height="205dp"
+        android:layout_marginStart="11dp"
+        android:layout_marginEnd="11dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.285"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textview"
+        app:layout_constraintVertical_bias="0.395">
+
+        <Button
+            android:id="@+id/plusButton"
+            android:layout_width="85dp"
+            android:layout_height="58dp"
+            android:layout_margin="5dp"
+            android:text="+" />
+
+        <Button
+            android:id="@+id/subtractionButton"
+            android:layout_width="85dp"
+            android:layout_height="58dp"
+            android:layout_margin="5dp"
+            android:text="_" />
+
+        <Button
+            android:id="@+id/multiplicationbutton2"
+            android:layout_width="85dp"
+            android:layout_height="58dp"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:text="x" />
+
+        <Button
+            android:id="@+id/DivisionButton"
+            android:layout_width="85dp"
+            android:layout_height="58dp"
+            android:layout_margin="5dp"
+            android:text="/"
+            android:visibility="visible" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
